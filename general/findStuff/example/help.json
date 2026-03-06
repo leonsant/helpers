@@ -1,0 +1,5 @@
+{
+    "Description": "A script to say hello",
+    "Name": "hello.sh",
+    "Type": "Script"
+}
